@@ -318,7 +318,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9856
 https://devda.undo.it/Stream/index.php?id=davinci-tv&ext=.m3u8
 
 #EXTINF:-1 tvg-id="kbsworld" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/654179-KBS.png" group-title="🎬 BOX - International Channels",KBS World 
-https://world.gscdn.kbs.co.kr/world-02/world-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDIvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc4NzAxNDI2OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=ICH7P4xKvCVGymcCm7TCdoyLOlstC~6KcHouAsSMgbXWp3xxG-gFxb~v33Qp-IJ0O-Nw8Opi7rlVN1yamRLQvD4xH3b2Q9m-~5x5iNqsolvHbJrRX1kC~n2WQ~jaV~XS6nraMw-u6UqyyOclBGkg6gJgTTMRIINf4A1Aat2CsCMbm0UcTUp2dbrgidlhQKvU2AV3wiZwNGVYynGbwps0Afz4My1Dj9q2EXg5UF62Y12v1zrso5baN1OS7F4g8i-quxKyB1QxhizrFMM4amIgzUSzOE~Lh6FXEjy0ej3MZMb2YWSnY1lM0qtlYKDcippF1knevpVI~RPLLhiakyq4RQ__
+https://freem3u.xyz/api/live/play.m3u8?vid=213
 
 #EXTINF:-1 tvg-id="MTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwuEVW-C4I3I0FgisoS7HZ6_0KAHh2SSnQC1aJ7vSbyml9_Izm7dmI-Isa&s=10" group-title="🎬 BOX - International Channels",MTV 
 https://sg001-cdw18826playnow.ankb.qzz.io/red/api/stream/GETred/USA_MTV/index.m3u8?token=snYheZmfoT3BDCfcS8k4FNfCJbel4iveQYtx7ZMH
@@ -387,48 +387,6 @@ https://sg002-cdw039026playnow.ankb.qzz.io/dashdrm/api/stream/GETdashdrm/7XPZfOc
 #EXTINF:-1 tvg-id="cbeebies" tvg-logo="https://s72140.cdn.mytvnet.vn/vimages/7d/d5/58/8c/ce/ea/7d58c-pcbeebieshd-channel-unkn.png" group-title="🎬 BOX - International Channels",Cbeebies 
 https://sg002-cdw039026playnow.ankb.qzz.io/dashdrm/api/stream/GETdashdrm/qbj__gryRPNJXaEni-lzFt0lrASwVOAof6Qr6lPyifgVvxpB8lgruEs/manifest.m3u8?token=Ken1402@
 
-#EXTINF:-1 tvg-id="tv360-promo" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_640_360.png",TV360 Promo 
-https://streams.ankb.qzz.io/viettel/tv360-promo.m3u8
-
-#EXTINF:-1 tvg-id="tv360-phim-viet" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549899305/f54a93a767c5_640_360.png",TV360 Phim Việt 
-https://streams.ankb.qzz.io/viettel/360-phim-viet.m3u8
-
-#EXTINF:-1 tvg-id="tv360-phim-au-my" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697767861/9a6dc88794cf_640_360.png",TV360 Phim Âu Mỹ 
-https://streams.ankb.qzz.io/viettel/360-phim-au-my.m3u8
-
-#EXTINF:-1 tvg-id="tv360-hoat-hinh" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549978212/fcfc9c6d7919_640_360.png",TV360 Hoạt Hình 
-https://streams.ankb.qzz.io/viettel/360-hoat-hinh.m3u8
-
-#EXTINF:-1 tvg-id="tv360-phim-hoa-ngu" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697736867/3854900b7263_640_360.png",TV360 Phim Hoa Ngữ 
-https://streams.ankb.qzz.io/viettel/360-phim-hoa-ngu.m3u8
-
-#EXTINF:-1 tvg-id="tv360-hanh-dong-chau-a" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/08/10/1775617851169/1f38a5af77c1_640_360.png",TV360 Hành Động Châu Á 
-https://streams.ankb.qzz.io/viettel/360-hanh-dong-chau-a.m3u8
-
-#EXTINF:-1 tvg-id="tv360-k-drama" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/21/1775744591740/79928f9b003f_640_360.png",TV360 K-Drama 
-https://streams.ankb.qzz.io/viettel/360-k-drama.m3u8
-
-#EXTINF:-1 tvg-id="tv360-hai-tinh-cam" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063183880/03439dc9da19_640_360.png",TV360 Hài - Tình Cảm 
-https://streams.ankb.qzz.io/viettel/360-hai-tinh-cam.m3u8
-
-#EXTINF:-1 tvg-id="tv360-phim-kinh-dien" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063200976/6ced2ef539a4_640_360.png",TV360 Phim Kinh Điển 
-https://streams.ankb.qzz.io/viettel/360-phim-kinh-dien.m3u8
-
-#EXTINF:-1 tvg-id="tv360-anime" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063223569/462daff06d9d_640_360.png",TV360 Anime 
-https://streams.ankb.qzz.io/viettel/360-anime.m3u8
-
-#EXTINF:-1 tvg-id="tv360-thieu-nhi" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/06/18/13/1781765362332/737c1501b0c5_640_360.png",TV360 Thiếu Nhi 
-https://streams.ankb.qzz.io/viettel/360-thieu-nhi.m3u8
-
-#EXTINF:-1 tvg-id="tv360-phim-4k" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/07/30/10/1785382803894/362700e9107b_640_360.png",TV360 Phim 4K 
-https://streams.ankb.qzz.io/viettel/360-phim-4k.m3u8
-
-#EXTINF:-1 tvg-id="tv360-mrbean" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858821345/520250e785d1_640_360.png",TV360 Mr Bean 
-https://streams.ankb.qzz.io/viettel/tv360-mrbean.m3u8
-
-#EXTINF:-1 tvg-id="tv360-doraemon" group-title="🎬 BOX - International Channels" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859203131/6878ad4f88c0_480_270.png",TV360 Doraemon 
-https://streams.ankb.qzz.io/viettel/360-doraemon.m3u8
-
 
 # ==========================================
 # 📺 DANH SÁCH KÊNH THỂ THAO
@@ -479,9 +437,6 @@ https://streams.ankb.qzz.io/viettel/tv360-10.m3u8
 
 #EXTINF:-1 tvg-id="tv360-11" group-title="⚽ SPORTS - Thể thao" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-ali1.tv360.vn/image1/2025/09/30/16/175922342147/3c89be41fe63_640_360.png",TV360+ 11 
 https://streams.ankb.qzz.io/viettel/tv360-11.m3u8
-
-#EXTINF:-1 tvg-id="astropl" group-title="⚽ SPORTS - Thể thao" group-logo="https://toiyeuvietnam.dpdns.org/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",Astro Premier League 
-http://4kgood.org:80/live/Ayouragadi_988033/wsyxICxa/1163684.m3u8
 
 # ==========================================
 # 📺 DANH SÁCH NHẠC
